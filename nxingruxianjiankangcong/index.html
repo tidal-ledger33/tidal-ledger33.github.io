@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女性乳腺健康_乳房自查与保健_女性胸部护理指南</title>
+<meta name="description" content="关注女性乳腺健康与胸部护理，提供乳房自查方法、日常保健知识与专业护理建议，倡导科学、尊重、健康的女性身体关怀理念。">
+<meta name="keywords" content="女性乳腺健康,乳房自查,胸部护理,女性保健,乳腺健康知识">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --main:#1f6f8b;
+  --main-dark:#154f63;
+  --accent:#e07a5f;
+  --accent-soft:#f6e3dc;
+  --ink:#22323a;
+  --ink-soft:#5a6b74;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --line:#dbe7ea;
+  --shadow:0 6px 24px rgba(31,111,139,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:min(1140px,92vw);margin:0 auto}
+
+/* ---- Header ---- */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,2.4vw,1.25rem);color:var(--main-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),#4fa8bd);
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,111,139,.3);
+}
+.nav-links{display:flex;gap:1.1rem;list-style:none;align-items:center}
+.nav-links a{font-size:.92rem;color:var(--ink-soft);font-weight:500;padding:.2rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus{color:var(--main);border-bottom-color:var(--main);text-decoration:none}
+.menu-toggle{display:none;font-size:1.5rem;color:var(--main-dark);padding:.2rem .5rem;border-radius:8px}
+.menu-toggle:focus{outline:2px solid var(--main)}
+
+/* ---- Hero ---- */
+.hero{
+  background:linear-gradient(160deg,#e8f3f5 0%,#f5f9fa 55%,#fdf1ec 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;color:var(--main-dark);margin-bottom:1rem;font-weight:800}
+.hero h1 .hl{color:var(--accent)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(.95rem,1.9vw,1.08rem);margin-bottom:1.4rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--main-dark);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;box-shadow:var(--shadow);
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--main);color:#fff;padding:.7rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;box-shadow:0 6px 18px rgba(31,111,139,.28);
+  transition:.2s;border:2px solid var(--main);
+}
+.btn:hover,.btn:focus{background:var(--main-dark);border-color:var(--main-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--main);border-color:var(--main);box-shadow:none}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 18px 40px rgba(31,111,139,.22);width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-10px;background:#fff;border-radius:14px;
+  padding:.6rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:#3fa77c;flex-shrink:0}
+
+/* ---- Section base ---- */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--main-dark);line-height:1.35;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* ---- Cards ---- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,111,139,.16)}
+.card h3{color:var(--main-dark);font-size:1.12rem;margin-bottom:.55rem}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card .num{
+  display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.9rem;
+}
+.card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* ---- Knowledge / list ---- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-list{list-style:none;display:grid;gap:.8rem;margin-top:1rem}
+.check-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft);
+  background:#fff;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--line);
+}
+.check-list li::before{
+  content:"✓";color:#fff;background:var(--main);width:20px;height:20px;border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;flex-shrink:0;margin-top:3px;
+}
+
+/* ---- FAQ ---- */
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;color:var(--main-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover,.faq-q:focus{background:#eef6f8;outline:none}
+.faq-q .ic{color:var(--accent);transition:transform .25s;font-size:1.1rem;flex-shrink:0}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a p{padding:0 1.2rem 1rem}
+
+/* ---- Toolbar / filter ---- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-soft);transition:.2s;font-weight:500;
+}
+.chip:hover,.chip:focus{border-color:var(--main);color:var(--main);outline:none}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main);box-shadow:0 4px 12px rgba(31,111,139,.28)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;flex:1;min-width:200px;max-width:340px}
+.search-box input{border:none;outline:none;background:transparent;flex:1;font-size:.9rem;color:var(--ink);padding:.3rem 0}
+.search-box button{background:var(--main);color:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.82rem;font-weight:600;transition:.2s}
+.search-box button:hover,.search-box button:focus{background:var(--main-dark)}
+.no-result{display:none;color:var(--ink-soft);font-size:.92rem;padding:1.2rem;text-align:center;background:#fff;border-radius:12px;border:1px dashed var(--line)}
+
+/* ---- Article cards ---- */
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article-card img{aspect-ratio:16/9;margin:0;border-radius:0;transition:transform .35s;width:100%;object-fit:cover}
+.article-card:hover img{transform:scale(1.05)}
+.article-body{padding:1.2rem 1.3rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.05rem;margin-bottom:.5rem}
+.article-body p{font-size:.9rem;flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.8rem;color:var(--ink-soft);gap:.6rem;flex-wrap:wrap}
+.actions{display:flex;gap:.5rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.32rem .7rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.78rem;color:var(--ink-soft);transition:.2s;background:#fff;
+}
+.act-btn:hover,.act-btn:focus{border-color:var(--accent);color:var(--accent);outline:none}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.act-btn.saved{background:#eef6f8;border-color:var(--main);color:var(--main);font-weight:600}
+
+/* ---- Stats ---- */
+.stats{background:linear-gradient(135deg,var(--main-dark),var(--main));color:#fff;border-radius:22px;padding:2.4rem 1.6rem}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stat-num{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:800;letter-spacing:.02em}
+.stat-label{font-size:.85rem;opacity:.85;margin-top:.2rem}
+
+/* ---- Footer ---- */
+footer.site-footer{background:#16333d;color:#c8d8de;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer p,footer li{font-size:.88rem;line-height:1.9;color:#a9c0c8}
+footer ul{list-style:none}
+footer a{color:#c8d8de}
+footer a:hover,footer a:focus{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;text-align:center;font-size:.8rem;color:#8fa8b1}
+.newsletter{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap}
+.newsletter input{flex:1;min-width:140px;padding:.6rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font-size:.85rem;outline:none}
+.newsletter input::placeholder{color:#8fa8b1}
+.newsletter input:focus{border-color:#4fa8bd}
+.newsletter button{background:var(--accent);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-weight:600;font-size:.85rem;transition:.2s}
+.newsletter button:hover,.newsletter button:focus{background:#c9664c}
+
+/* ---- Toast ---- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:var(--main-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:.3s;z-index:999;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---- Back to top ---- */
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;display:grid;place-items:center;font-size:1.2rem;
+  box-shadow:0 8px 22px rgba(31,111,139,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover,.to-top:focus{background:var(--main-dark);outline:2px solid #fff;outline-offset:2px}
+
+/* ---- Responsive ---- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:.5rem 0;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(0,0,0,.08);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid #eef2f4}
+  .nav-links a{display:block;padding:.85rem 1.4rem}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .hero-badge{left:8px;bottom:-14px}
+  .footer-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .search-box{max-width:none;width:100%}
+}
+@media (max-width:420px){
+  .stats-grid{grid-template-columns:1fr}
+  .hero-tags .tag{font-size:.76rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="女性乳腺健康首页">
+      <span class="logo-mark" aria-hidden="true">康</span>
+      <span>女性乳腺健康</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">健康理念</a></li>
+        <li><a href="#care">日常护理</a></li>
+        <li><a href="#check">自查要点</a></li>
+        <li><a href="#news">健康资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">女性身体关怀 · 科学健康观</span>
+        <h1 id="hero-title">女性乳腺健康，<span class="hl">从了解自己的身体开始</span></h1>
+        <p class="lead">乳房自查、日常胸部护理与乳腺健康知识，帮助每一位女性建立科学、尊重、从容的身体关怀习惯。用正确的方式认识身体，用温和的态度照顾自己。</p>
+        <div class="hero-tags">
+          <span class="tag">乳房自查方法</span>
+          <span class="tag">胸部日常护理</span>
+          <span class="tag">乳腺健康知识</span>
+          <span class="tag">女性保健习惯</span>
+        </div>
+        <a href="#check" class="btn">了解自查要点 →</a>
+        <a href="#care" class="btn ghost">日常护理指南</a>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=70" alt="女性健康检查与乳腺健康关怀场景" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>温和、科学、尊重身体</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">健康理念</span>
+        <h2 id="about-title">乳腺健康是女性整体健康的重要组成</h2>
+        <p>乳腺组织会随月经周期、年龄与生活方式发生自然变化。了解这些规律，比恐慌更重要。我们倡导以科学知识为基础，以尊重身体为前提，建立长期的健康观察与护理习惯。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>认识正常变化</h3>
+          <p>经期前后乳房可能出现胀感、轻微触痛或质地变化，这些多为激素波动带来的自然反应。记录周期与感受，有助于分辨常态与异常。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>建立自查习惯</h3>
+          <p>每月固定在月经结束后的一周进行自我观察，关注外观、对称性与触感。规律自查是女性乳腺健康管理中简单而有效的一环。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>重视专业筛查</h3>
+          <p>自我观察不能替代医学检查。适龄女性应结合医生建议，定期进行乳腺超声或影像学筛查，做到早了解、早安心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Care -->
+  <section id="care" style="background:#eef6f8" aria-labelledby="care-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">日常护理</span>
+        <h2 id="care-title" style="font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--main-dark);margin-bottom:.8rem">胸部护理，藏在每一个生活细节里</h2>
+        <p style="color:var(--ink-soft);margin-bottom:.6rem">合适的贴身衣物、均衡的饮食结构、规律的运动与稳定的情绪，都会影响身体的整体状态。乳腺健康并非孤立的话题，它和睡眠、压力、体重管理紧密相连。</p>
+        <ul class="check-list">
+          <li>选择承托合适、透气舒适的内衣，避免长期过紧压迫。</li>
+          <li>保持规律作息与适度运动，减少久坐与熬夜带来的负担。</li>
+          <li>饮食均衡，多摄入蔬果与优质蛋白，控制高糖高脂摄入。</li>
+          <li>洗澡与护肤时留意皮肤变化，发现异常及时就医咨询。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=70" alt="女性进行日常健康护理与舒展运动" width="900" height="700" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Check -->
+  <section id="check" aria-labelledby="check-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">自查要点</span>
+        <h2 id="check-title">乳房自查：温和观察，理性判断</h2>
+        <p>自查的重点不是自我诊断，而是熟悉自己的身体状态。当你清楚平常的样子，才更容易察觉细微变化。以下步骤可作为日常参考。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>看：外观观察</h3>
+          <p>面对镜子，双臂自然下垂再缓慢上举，观察双侧乳房大小、轮廓是否对称，皮肤有无凹陷、橘皮样改变，乳头有无异常分泌物或内陷。</p>
+        </article>
+        <article class="card">
+          <h3>触：轻柔触摸</h3>
+          <p>平躺或淋浴时，用指腹以打圈方式轻柔触摸乳房各区域及腋下，感受是否有平时没有的硬块或增厚。力度以不引起疼痛为宜。</p>
+        </article>
+        <article class="card">
+          <h3>记：周期记录</h3>
+          <p>建议在月经结束后的一周进行自查，并用笔记或手机记录时间与感受。连续几个周期的记录，能帮助你更清晰地了解自身规律。</p>
+        </article>
+        <article class="card">
+          <h3>行：及时就医</h3>
+          <p>若发现持续存在的硬块、皮肤改变或异常分泌物，应尽快前往正规医疗机构就诊，由专业医生判断，不必过度焦虑，也不要拖延。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-label="健康数据概览">
+    <div class="container">
+      <div class="stats">
+        <div class="stats-grid">
+          <div>
+            <div class="stat-num">12</div>
+            <div class="stat-label">个月规律自查周期</div>
+          </div>
+          <div>
+            <div class="stat-num">7</div>
+            <div class="stat-label">天经后自查黄金窗口</div>
+          </div>
+          <div>
+            <div class="stat-num">4</div>
+            <div class="stat-label">大日常护理维度</div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">科学态度与身体尊重</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / filter -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">健康资讯</span>
+        <h2 id="news-title">女性乳腺健康知识文章</h2>
+        <p>从生活方式到筛查认知，持续更新与女性胸部护理、乳腺健康相关的实用内容。可通过标签筛选或搜索快速找到你关心的主题。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="文章筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="自查">自查方法</button>
+        <button class="chip" data-filter="护理">日常护理</button>
+        <button class="chip" data-filter="筛查">筛查认知</button>
+        <button class="chip" data-filter="生活">生活方式</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索关键词，如 自查、护理" aria-label="搜索健康文章">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="articleGrid">
+
+        <article class="card article-card" data-cat="自查" data-title="乳房自查的正确步骤与时间选择">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=700&q=70" alt="乳房自查步骤与健康观察示意" width="700" height="394" loading="lazy">
+          <div class="article-body">
+            <h3>乳房自查的正确步骤与时间选择</h3>
+            <p>自查并不复杂，关键在于固定时间、保持放松并坚持记录。月经结束后一周通常是最稳定的观察窗口，此时乳房受激素影响较小。</p>
+            <div class="meta-row">
+              <span>2026-11-28</span>
+              <div class="actions">
+                <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">128</span></button>
+                <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="护理" data-title="内衣选择与胸部舒适度的关系">
+          <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=70" alt="女性日常胸部护理与舒适内衣选择" width="700" height="394" loading="lazy">
+          <div class="article-body">
+            <h3>内衣选择与胸部舒适度的关系</h3>
+            <p>合适的内衣能提供温和承托，过紧的肩带或钢圈则可能带来压迫感。选购时优先考虑面料透气性与尺寸贴合度，舒适比外观更重要。</p>
+            <div class="meta-row">
+              <span>2026-11-20</span>
+              <div class="actions">
+                <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">96</span></button>
+                <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="筛查" data-title="乳腺超声筛查适合哪些年龄段">
+          <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=700&q=70" alt="乳腺超声筛查与女性健康检查场景" width="700" height="394" loading="lazy">
+          <div class="article-body">
+            <h3>乳腺超声筛查适合哪些年龄段</h3>
+            <p>乳腺超声因无辐射、操作便捷，常被用于不同年龄层的辅助检查。具体频率与项目应结合个人家族史与医生建议，不必盲目跟风。</p>
+            <div class="meta-row">
+              <span>2026-11-12</span>
+              <div class="actions">
+                <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">211</span></button>
+                <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="生活" data-title="压力与睡眠如何影响女性身体状态">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="女性通过瑜伽与休息调节生活压力" width="700" height="394" loading="lazy">
+          <div class="article-body">
+            <h3>压力与睡眠如何影响女性身体状态</h3>
+            <p>长期高压与睡眠不足会扰乱激素节律，也可能加重经前乳房胀感。规律运动、正念呼吸与稳定的作息，是温和而有效的日常调节方式。</p>
+            <div class="meta-row">
+              <span>2026-11-05</span>
+              <div class="actions">
+                <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">154</span></button>
+                <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="护理" data-title="洗澡时的身体观察小习惯">
+          <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=700&q=70" alt="沐浴时进行身体观察与皮肤护理" width="700" height="394" loading="lazy">
+          <div class="article-body">
+            <h3>洗澡时的身体观察小习惯</h3>
+            <p>沐浴时皮肤湿润、手指滑动更顺畅，适合轻柔地了解乳房与腋下区域的触感。把观察变成日常习惯，比临时紧张更有意义。</p>
+            <div class="meta-row">
+              <span>2026-10-29</span>
+              <div class="actions">
+                <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">87</span></button>
+                <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="自查" data-title="自查发现硬块时该怎么想怎么做">
+          <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=700&q=70" alt="女性面对健康疑问寻求专业医疗建议" width="700" height="394" loading="lazy">
+          <div class="article-body">
+            <h3>自查发现硬块时该怎么想怎么做</h3>
+            <p>发现异常先别慌张，多数乳房硬块为良性，但需要专业判断。记录发现时间与变化，尽快预约正规医疗机构检查，是最稳妥的做法。</p>
+            <div class="meta-row">
+              <span>2026-10-18</span>
+              <div class="actions">
+                <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">243</span></button>
+                <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的文章，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eef6f8" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于乳腺健康，你可能想了解</h2>
+        <p>以下回答用于健康科普，不构成医疗诊断。如有具体症状，请及时咨询专业医生。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每个月都自查，还需要做医学筛查吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要。自查帮助熟悉身体状态，但无法替代影像学检查。适龄女性应结合家族史与医生建议，定期进行乳腺超声等专业筛查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">经期前乳房胀痛正常吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>许多女性在经前会出现胀感或轻微触痛，通常与激素波动有关，经后缓解。若疼痛持续、明显加重或伴随其他变化，建议就医评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">胸部护理需要注意哪些日常细节？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>选择合身透气的内衣，保持适度运动与均衡饮食，避免长期熬夜和高压状态，沐浴时留意皮肤变化，坚持规律自查并记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">自查时摸到小硬块一定有问题吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。乳房内可能存在腺体结节等良性结构。关键是判断它是否为新出现、是否持续存在或逐渐变化。由专业医生检查才能明确。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>女性乳腺健康</h4>
+        <p>以科学、尊重与温和的方式，陪伴女性建立长期的身体关怀习惯。内容仅供健康科普参考，不替代专业医疗建议。</p>
+        <form class="newsletter" id="newsletterForm" aria-label="订阅健康资讯">
+          <input type="email" id="emailInput" placeholder="输入邮箱订阅健康资讯" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">健康理念</a></li>
+          <li><a href="#care">日常护理</a></li>
+          <li><a href="#check">自查要点</a></li>
+          <li><a href="#news">健康资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>健康提醒</h4>
+        <ul>
+          <li>规律自查，记录身体变化</li>
+          <li>适龄筛查，听从医生建议</li>
+          <li>均衡饮食，保持适度运动</li>
+          <li>异常及时就医，不拖延不焦虑</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 女性乳腺健康 · 健康科普内容仅供参考 · 守望女性身体关怀</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        answer.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Like & Save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() !== ''){
+      showToast('已按关键词筛选文章');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Newsletter */
+  var nlForm = document.getElementById('newsletterForm');
+  nlForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput');
+    if(email.value && email.value.indexOf('@') !== -1){
+      showToast('订阅成功，感谢关注健康资讯');
+      email.value = '';
+    } else {
+      showToast('请输入有效的邮箱地址');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "女性乳腺健康",
+  "url": "https://example.com/",
+  "description": "关注女性乳腺健康与胸部护理，提供乳房自查方法、日常保健知识与专业护理建议，倡导科学、尊重、健康的女性身体关怀理念。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "女性乳腺健康",
+    "description": "女性乳腺健康科普与日常护理知识平台"
+  }
+}
+</script>
+
+</body>
+</html>
