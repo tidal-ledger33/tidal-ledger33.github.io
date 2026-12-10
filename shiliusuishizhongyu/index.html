@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十六岁时终于忍不住哭了_青春情绪故事_少年成长心事记录</title>
+<meta name="description" content="十六岁时终于忍不住哭了，记录少年在学业压力、友情与自我认同中的真实情绪瞬间，呈现青春期成长的柔软与力量，唤起共鸣与陪伴。">
+<meta name="keywords" content="十六岁时终于忍不住哭了,青春情绪,少年成长,成长故事,青春期心理">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/sixteen-cry">
+<meta property="og:title" content="十六岁时终于忍不住哭了_青春情绪故事_少年成长心事记录">
+<meta property="og:description" content="记录十六岁那年终于忍不住哭了的瞬间，关于学业压力、友情与自我认同的少年成长心事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3157b8;
+  --brand-deep:#1f3c88;
+  --brand-soft:#e8eefc;
+  --accent:#e2743a;
+  --ink:#17202e;
+  --ink-2:#43506a;
+  --muted:#7b879c;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --line:#dfe5f1;
+  --shadow:0 10px 30px rgba(31,60,136,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.container{width:min(1140px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid #a9c0f5}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,var(--brand-deep) 0%,var(--brand) 58%,#4c74d4 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;
+  border-radius:50%;background:rgba(255,255,255,.10);
+}
+.hero::before{
+  content:"";position:absolute;left:-80px;bottom:-140px;width:260px;height:260px;
+  border-radius:50%;background:rgba(226,116,58,.22);
+}
+.hero .container{position:relative;z-index:2}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);margin-bottom:.7rem;max-width:20em}
+.hero p.lead{font-size:clamp(1rem,2vw,1.12rem);color:#e6ecff;max-width:44em;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:12px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,116,58,.35)}
+.btn-primary:hover{background:#c95f28;text-decoration:none;box-shadow:0 10px 24px rgba(226,116,58,.45)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-2)}
+
+/* story grid */
+.grid-3{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,60,136,.16);border-color:#c3d2f0}
+.card h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card .meta{font-size:.82rem;color:var(--muted)}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
+  display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:.9rem;
+}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .2rem 0;text-align:center}
+
+/* voices / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.38rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.voice-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(2,1fr)}
+.voice-card{display:flex;flex-direction:column;gap:.5rem}
+.voice-card .who{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#6d92e8);
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none;
+}
+.who strong{display:block;font-size:.95rem}
+.who span{font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:.6rem;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fbfcff;border-radius:999px;
+  padding:.32rem .9rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdece2;border-color:var(--accent);color:#b5551f}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act:focus-visible{outline:3px solid #a9c0f5}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:10px;top:6px;bottom:6px;width:3px;background:var(--brand-soft);border-radius:2px;
+}
+.timeline li{position:relative;padding-left:2.4rem;margin-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25rem;color:var(--brand-deep)}
+.timeline p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .2s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1rem;color:var(--ink-2);font-size:.95rem;margin:0}
+.faq-item.open .faq-a{max-height:520px}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;
+  border-radius:20px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.band blockquote{margin:0 auto;max-width:38em;font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:600;line-height:1.8}
+.band cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:#c8d6fb}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem .6rem}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#101a30;color:#b9c6e0;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9c6e0}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.copyright{border-top:1px solid #24324f;padding-top:1.2rem;font-size:.86rem;color:#7f8eab;text-align:center}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#17202e;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,48,.55);display:none;align-items:center;justify-content:center;
+  z-index:150;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal p{font-size:.95rem;color:var(--ink-2)}
+.modal .btn{margin-top:.6rem}
+.modal-close{float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);border-radius:8px;cursor:pointer;padding:.2rem .6rem;font-weight:700}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(49,87,184,.4);opacity:0;pointer-events:none;transition:opacity .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:3px solid #a9c0f5}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .8rem 1rem;box-shadow:0 14px 24px rgba(31,60,136,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%}
+  .grid-3{grid-template-columns:1fr}
+  .voice-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>十六岁时终于忍不住哭了</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">心事现场</a></li>
+        <li><a href="#moments">成长片段</a></li>
+        <li><a href="#voices">共鸣回声</a></li>
+        <li><a href="#timeline">那年轨迹</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="container">
+      <span class="hero-tag">青春情绪记录 · 少年成长心事</span>
+      <h1>十六岁时终于忍不住哭了，那些被我们藏起来的柔软瞬间</h1>
+      <p class="lead">
+        十六岁像一条被拉得很紧的弦，白天用力微笑，夜里独自消化。终于在某个再普通不过的傍晚，
+        眼泪先一步落下来。这里记录十六岁那年终于忍不住哭了的瞬间，也记录哭过之后，慢慢学会与自己相处的少年。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#voices">读一读共鸣回声</a>
+        <a class="btn btn-ghost" href="#story">进入心事现场</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Story</span>
+        <h2>心事现场：那个傍晚，十六岁时终于忍不住哭了</h2>
+        <p>一个关于成绩单、晚自习和回家路灯的故事。它并不特别，却让很多十六岁的人在其中看见自己。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>
+            十六岁那年，教室后墙贴着一张成绩排名表，红笔写下的名次每周都会更新。林知远一直把它当成一条看不见的线，
+            线的那一头是父母期待的眼神。他习惯在早读课前十分钟到教室，习惯把错题本抄得工整，习惯把每一句“我没事”说得轻描淡写。
+            直到那个周三的傍晚，月考成绩发下来，他在走廊尽头站了很久。
+          </p>
+          <p>
+            风从窗户缝里挤进来，吹得试卷哗啦响。他想起早上母亲塞进书包的鸡蛋，想起父亲那句“尽力就好”之后长长的沉默，
+            忽然觉得心里有什么东西松开了。十六岁时终于忍不住哭了，不是因为名次掉了几名，而是因为太久没有允许自己难过。
+          </p>
+          <p>
+            后来他把这件事写进了周记。语文老师在末尾批了六个字：允许自己脆弱。那一刻他才明白，眼泪不是失败的通知书，
+            而是身体在提醒他，你也需要被好好照顾。很多年以后，他依然记得那个傍晚的光，和哭过之后格外清明的呼吸。
+          </p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="十六岁少年坐在书桌前翻看错题本的学习场景" loading="lazy" width="900" height="600">
+          <figcaption>十六岁的书桌、错题本，和一条看不见的排名线。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="moments" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Moments</span>
+        <h2>成长片段：十六岁时终于忍不住哭了的几种模样</h2>
+        <p>每个人落泪的触发点都不同，但那种“憋了很久突然松开”的感受，却出奇地相似。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">📘</div>
+          <h3>成绩单之后</h3>
+          <p>把排名表折起来放进抽屉，转身看见窗外的天特别蓝。十六岁时终于忍不住哭了，是因为终于承认努力也可能有落差。</p>
+          <span class="meta">学业压力 · 自我期待</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🤝</div>
+          <h3>友情的小裂缝</h3>
+          <p>一句没解释清的误会，让并肩走了两年的两个人沉默了三天。眼泪落下来时，才发现自己比想象中更在意这段关系。</p>
+          <span class="meta">同伴关系 · 沟通</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🌙</div>
+          <h3>深夜的一通电话</h3>
+          <p>电话那头妈妈问“怎么还不睡”，他忽然哽住。十六岁时终于忍不住哭了，是因为被一句平常的关心击中了。</p>
+          <span class="meta">家庭支持 · 情绪出口</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🎯</div>
+          <h3>被否定的热爱</h3>
+          <p>喜欢的事被说成“不务正业”，他把画本合上又打开。哭过之后，他决定给热爱留一个不被打扰的角落。</p>
+          <span class="meta">兴趣坚持 · 自我认同</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🏃</div>
+          <h3>操场上的最后一圈</h3>
+          <p>跑完八百米，汗和泪混在一起，谁也看不出来。身体累到极限的时候，心里的事反而有了位置安放。</p>
+          <span class="meta">运动释放 · 情绪调节</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">✍️</div>
+          <h3>写进日记的那页</h3>
+          <p>他把心事写满一页，发现纸上没有评判。文字接住了十六岁时终于忍不住哭了的那个夜晚，也接住了往后的自己。</p>
+          <span class="meta">书写表达 · 自我陪伴</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>共鸣回声：他们也有过十六岁时终于忍不住哭了</h2>
+        <p>下面这些片段来自不同城市的十六岁，情绪标签可以筛选，愿你在其中找到一句“我懂”。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="情绪标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="学业">学业</button>
+        <button class="chip" data-tag="友情">友情</button>
+        <button class="chip" data-tag="家庭">家庭</button>
+        <button class="chip" data-tag="自我">自我</button>
+      </div>
+
+      <div class="voice-grid" id="voiceGrid">
+        <article class="card voice-card" data-tag="学业">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><strong>陈小满</strong><span>高二 · 学业标签</span></div>
+          </div>
+          <p>模考成绩出来那天，我在楼梯间坐了很久。十六岁时终于忍不住哭了，哭完把卷子按题型重新整理，忽然觉得没那么怕了。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="37">👍 共鸣 <span class="num">37</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">分享提示</button>
+          </div>
+        </article>
+
+        <article class="card voice-card" data-tag="友情">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><strong>周屿</strong><span>高一 · 友情标签</span></div>
+          </div>
+          <p>和最好的朋友冷战一周，最后是他在雨里等我。十六岁时终于忍不住哭了，我们谁都没说抱歉，但一起吃了很烫的面。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="52">👍 共鸣 <span class="num">52</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">分享提示</button>
+          </div>
+        </article>
+
+        <article class="card voice-card" data-tag="家庭">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div><strong>许星禾</strong><span>高二 · 家庭标签</span></div>
+          </div>
+          <p>爸爸第一次跟我说“对不起”，我反而哭得更厉害。十六岁时终于忍不住哭了，原来大人也在学着怎么爱我们。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="68">👍 共鸣 <span class="num">68</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">分享提示</button>
+          </div>
+        </article>
+
+        <article class="card voice-card" data-tag="自我">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><strong>林一诺</strong><span>高一 · 自我标签</span></div>
+          </div>
+          <p>花了一整个下午画完的画被揉皱了。十六岁时终于忍不住哭了，后来我把它展平贴回墙上，决定先为自己喜欢。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="45">👍 共鸣 <span class="num">45</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">分享提示</button>
+          </div>
+        </article>
+
+        <article class="card voice-card" data-tag="学业">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">沈</div>
+            <div><strong>沈知白</strong><span>高三 · 学业标签</span></div>
+          </div>
+          <p>错题本写到第三本，某天突然看不进一个字。十六岁时终于忍不住哭了，第二天我给自己放了半天假，效率反而回来了。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="29">👍 共鸣 <span class="num">29</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">分享提示</button>
+          </div>
+        </article>
+
+        <article class="card voice-card" data-tag="友情">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">罗</div>
+            <div><strong>罗小鹿</strong><span>高二 · 友情标签</span></div>
+          </div>
+          <p>转学后第一个月没有朋友，午餐总是一个人。十六岁时终于忍不住哭了，后来有人递来半块巧克力，世界就亮了一点。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="61">👍 共鸣 <span class="num">61</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act share">分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>那年轨迹：从忍住到松开的一段路</h2>
+        <p>情绪不是一瞬间的事，它有一条慢慢积累、慢慢被看见的路径。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第一阶段 · 把所有情绪折好</h3>
+          <p>把考卷藏进书包最底层，把委屈说成“没什么”。十六岁的少年擅长用“我没事”打包一切，却很少有人教他们怎么拆开。</p>
+        </li>
+        <li>
+          <h3>第二阶段 · 情绪开始找出口</h3>
+          <p>失眠、胃疼、对着窗外发呆，身体先于语言发出信号。十六岁时终于忍不住哭了，往往就发生在这些被忽略的小信号积满之后。</p>
+        </li>
+        <li>
+          <h3>第三阶段 · 眼泪落下的那一刻</h3>
+          <p>可能是一句关心，一段音乐，或是一个再普通不过的傍晚。哭不是崩溃，而是紧绷的弦终于允许自己松一松。</p>
+        </li>
+        <li>
+          <h3>第四阶段 · 学会对自己温柔</h3>
+          <p>写日记、去操场跑一圈、和信任的人说说话。少年慢慢明白，情绪需要被安放，而不是被消灭。</p>
+        </li>
+        <li>
+          <h3>第五阶段 · 带着柔软继续向前</h3>
+          <p>后来他依然会遇到难题，但不再害怕眼泪。十六岁时终于忍不住哭了这件事，成了他理解自己的起点。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="band">
+        <blockquote>“十六岁时终于忍不住哭了，不是因为我输了，而是因为我终于愿意心疼一下自己。”</blockquote>
+        <cite>—— 一位曾在晚自习后独自走过长街的少年</cite>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Together</span>
+        <h2>被记录下来的十六岁，并不孤单</h2>
+        <p>当我们愿意把十六岁时终于忍不住哭了的故事讲出来，情绪就从一个人的重量，变成很多人的相互照亮。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1200+</strong><span>收录的少年心事</span></div>
+        <div class="stat"><strong>36</strong><span>覆盖城市与校园</span></div>
+        <div class="stat"><strong>89%</strong><span>表示“被理解了”</span></div>
+        <div class="stat"><strong>4.8</strong><span>共鸣体验评分</span></div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2)">
+        这些数字背后，是一个个曾经把情绪调成静音的人。有人是成绩单前的沉默，有人是友情里的误会，有人是家庭中难以开口的期待。
+        当十六岁时终于忍不住哭了被写下来、被读见，它就不再是不可言说的秘密，而成为成长的一部分。
+        如果你也正处在这样的阶段，请记得：眼泪会被风干，而你依然值得被认真对待。
+      </p>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见疑问：关于十六岁的那场眼泪</h2>
+        <p>点击问题展开，看看这些关于情绪与成长的小解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十六岁时终于忍不住哭了，是心理太脆弱吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不是。哭泣是身体与情绪自我调节的方式之一。十六岁正处在学业、关系与自我认同同时变化的阶段，情绪波动是正常现象。允许自己哭，反而有助于把压力释放出来。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">哭过之后还是很难受，可以做些什么？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以先做一些低门槛的事：喝温水、洗把脸、到户外走十分钟、把心里的话写下来。如果低落持续较长时间，建议和信任的家人、老师或学校心理老师聊一聊，寻求更具体的支持。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何和父母说出“我最近有点撑不住”？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不必一次说完。可以从一句具体的描述开始，例如“这周我睡不太好”“考试后我有点沮丧”。具体的表达比“我没事”更容易让对方理解，也更方便获得实际的帮助。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">把十六岁的故事写下来有什么意义？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>书写让模糊的情绪变得可被看见。当十六岁时终于忍不住哭了被认真记录，它就从混乱的体验变成可以回望的经历，帮助人更清楚地理解自己，也给后来的人一点勇气。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>十六岁时终于忍不住哭了</h3>
+        <p style="font-size:.92rem;color:#97a6c2;max-width:24em">
+          一个记录少年成长心事的专题站点，关注十六岁时终于忍不住哭了的真实情绪，陪伴每一个正在长大的你。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">心事现场</a></li>
+          <li><a href="#moments">成长片段</a></li>
+          <li><a href="#voices">共鸣回声</a></li>
+          <li><a href="#timeline">那年轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>青春情绪</li>
+          <li>少年成长</li>
+          <li>成长故事</li>
+          <li>青春期心理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 十六岁时终于忍不住哭了 · 专注少年情绪与成长记录 · 内容仅作共鸣分享</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">把这段十六岁的心事分享给正在经历类似感受的朋友，让彼此知道：你不是一个人。</p>
+    <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"十六岁时终于忍不住哭了",
+  "url":"https://www.example.com/sixteen-cry",
+  "description":"记录十六岁时终于忍不住哭了的少年成长心事，关于学业压力、友情与自我认同的青春情绪故事。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"十六岁时终于忍不住哭了"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var voiceCards = document.querySelectorAll('#voiceGrid .voice-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      voiceCards.forEach(function(card){
+        var match = (tag === 'all') || (card.getAttribute('data-tag') === tag);
+        card.style.display = match ? '' : 'none';
+      });
+      showToast(tag === 'all' ? '已显示全部回声' : '已筛选：' + chip.textContent + ' 标签');
+    });
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.firstChild.textContent = liked ? '👍 已共鸣 ' : '👍 共鸣 ';
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这段十六岁的心事' : '已取消收藏');
+    });
+  });
+
+  /* 分享弹窗 + 复制链接 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var copyBtn = document.getElementById('copyBtn');
+
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalMask.classList.add('show');
+    });
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，去分享给朋友吧'); modalMask.classList.remove('show'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
