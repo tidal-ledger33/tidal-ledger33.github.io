@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刺激一区xx_国产影视精选_宅家观影国度</title>
+<meta name="description" content="刺激一区xx国产频道聚焦国产影视内容精选，带来分类推荐、观影指南、幕后资讯与影迷社区互动，为影视爱好者提供清晰的国产片单与观看参考。">
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-2:#6c3ef5;
+  --accent:#ff5e8a;
+  --ink:#1b2140;
+  --ink-soft:#4a5375;
+  --bg:#f4f6ff;
+  --card:#ffffff;
+  --line:#e2e6f5;
+  --ok:#12b886;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(45,58,130,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.5rem .8rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,1rem + .9vw,1.5rem);
+  font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;color:var(--ink-soft);letter-spacing:2px;-webkit-text-fill-color:var(--ink-soft);font-weight:500}
+nav.mainnav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+nav.mainnav a{
+  display:inline-block;padding:.42rem .78rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.92rem;transition:.25s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{
+  background:#e8ecff;color:var(--brand);text-decoration:none;
+}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .3rem .3rem .8rem;
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;cursor:pointer;background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.85rem;transition:.2s;
+}
+.search button:hover{filter:brightness(1.08)}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .85rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.4rem);
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(108,62,245,.20),transparent 62%),
+    radial-gradient(760px 380px at 6% 0%,rgba(255,94,138,.16),transparent 60%),
+    linear-gradient(180deg,#eef1ff, #f4f6ff 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  background:#e5eaff;border-radius:999px;padding:.25rem .8rem;margin-bottom:.9rem;
+}
+.hero h1{
+  font-size:clamp(1.55rem,1.2rem + 2.1vw,2.6rem);
+  line-height:1.35;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);max-width:40rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn-primary{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border:0;border-radius:999px;padding:.7rem 1.5rem;
+  font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(61,90,254,.32);
+  transition:transform .2s,box-shadow .2s;display:inline-block;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(61,90,254,.4);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-2)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-visual figcaption{font-size:.78rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff}
+
+/* sections */
+section{padding:clamp(2.4rem,4.5vw,3.8rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .tag{font-size:.76rem;letter-spacing:2px;color:var(--accent);font-weight:700}
+.sec-head h2{
+  font-size:clamp(1.25rem,1.05rem + 1.1vw,1.8rem);
+  margin:.4rem 0 .6rem;line-height:1.4;
+}
+.sec-head p{color:var(--ink-soft)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(45,58,130,.06);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:0 16px 32px rgba(45,58,130,.14);border-color:#c9d2ff;
+}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:#dfe4ff}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.03rem;line-height:1.5}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.chip{
+  align-self:flex-start;font-size:.72rem;background:#eef1ff;color:var(--brand-2);
+  border-radius:999px;padding:.14rem .62rem;letter-spacing:.5px;
+}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#8590b5}
+.card-meta .mini-actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.18rem .6rem;font-size:.76rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.active{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+
+/* filter bar */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.filters span{font-size:.85rem;color:var(--ink-soft);margin-right:.3rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;
+  box-shadow:0 6px 16px rgba(61,90,254,.28);
+}
+.empty-hint{color:var(--ink-soft);font-size:.9rem;padding:1rem 0;display:none}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.split h2{font-size:clamp(1.25rem,1.08rem + 1vw,1.75rem);margin-bottom:.8rem}
+.split p{color:var(--ink-soft);margin-bottom:.8rem}
+.split ul{list-style:none;display:grid;gap:.55rem}
+.split li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .95rem;font-size:.9rem;display:flex;gap:.6rem;align-items:flex-start;
+}
+.split li b{color:var(--brand-2)}
+.dot{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.62rem}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.2rem;transition:.25s;
+}
+.tl-item:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.tl-item h3{font-size:1rem;margin-bottom:.25rem}
+.tl-item time{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.tl-item p{font-size:.89rem;color:var(--ink-soft);margin-top:.35rem}
+
+/* faq */
+.faq{max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;font:inherit;font-weight:600;
+  padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);transition:.2s;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft)}
+.faq-a p{padding:0 1.15rem 1rem;font-size:.9rem}
+
+/* community panel */
+.panel{
+  background:linear-gradient(140deg,#1b2140,#2b3268 55%,#40307d);
+  color:#eef1ff;border-radius:24px;padding:clamp(1.6rem,3.5vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.panel h2{font-size:clamp(1.2rem,1.05rem + .9vw,1.7rem);margin-bottom:.7rem;color:#fff}
+.panel p{color:#c4cbee;font-size:.92rem}
+.panel .actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.panel .btn-primary{box-shadow:none}
+.panel .btn-ghost{background:transparent;color:#dfe4ff;border-color:#5a63a8}
+.panel .btn-ghost:hover{color:#fff;border-color:#fff}
+.panel ul{list-style:none;display:grid;gap:.5rem;font-size:.9rem;color:#d4daf7}
+.panel li::before{content:"◆";color:var(--accent);margin-right:.55rem;font-size:.7rem}
+
+/* newsletter */
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe input{
+  flex:1 1 14rem;border:1px solid #454d8a;background:#252b52;color:#fff;
+  border-radius:999px;padding:.65rem 1rem;font:inherit;font-size:.9rem;
+}
+.subscribe input::placeholder{color:#949cc7}
+.subscribe input:focus{outline:2px solid var(--brand);outline-offset:2px}
+
+/* footer */
+footer.site{
+  background:#141936;color:#a7b0d8;padding:2.8rem 0 1.6rem;font-size:.88rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.5px}
+footer.site ul{list-style:none;display:grid;gap:.45rem}
+footer.site a{color:#a7b0d8}
+footer.site a:hover{color:#fff}
+.foot-brand p{margin-top:.6rem;max-width:20rem;font-size:.84rem;line-height:1.8}
+.copy{
+  border-top:1px solid #262c52;margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d86b5;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b2140;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,20,42,.6);display:none;
+  align-items:center;justify-content:center;z-index:110;padding:1rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.7rem;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem}
+
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:100;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(61,90,254,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:34rem}
+  .panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:7rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.mainnav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;
+    box-shadow:0 14px 24px rgba(45,58,130,.12);
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.15rem}
+  nav.mainnav a{display:block;padding:.6rem .8rem;border-radius:10px}
+  .nav-tools .search{display:none}
+  .split{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="刺激一区xx 首页">刺激一区xx<small>国产影视内容精选</small></a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#pick">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">幕后资讯</a></li>
+        <li><a href="#community">影迷社区</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search">
+        <label for="searchInput" class="skip">搜索片单</label>
+        <input id="searchInput" type="search" placeholder="搜索片单关键词">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="btn-ghost" id="shareBtn" type="button">分享</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">国产影视 · 内容整理</span>
+        <h1>刺激一区xx：为<em>国产影视</em>爱好者整理的观影内容站</h1>
+        <p class="lead">刺激一区xx围绕国产影视题材做系统梳理，从类型片单、演员与主创信息，到幕后制作与观影体验讨论，帮助影迷用更短的时间找到想看的内容。页面内容以国产影视作品的选择与理解为中心，持续更新片单结构与关键词标签。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#pick">浏览精选片单</a>
+          <button class="btn-ghost" id="favToggle" type="button" aria-pressed="false">收藏本站</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>国产片单条目</span></div>
+          <div><strong>36</strong><span>类型标签</span></div>
+          <div><strong>9</strong><span>年度整理维度</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，呼应刺激一区xx国产影视精选的观影场景" width="900" height="600" loading="eager">
+        <figcaption>国产影视作品的观看场景与内容整理参考</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pick">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">精选片单</div>
+        <h2>刺激一区xx国产精选片单推荐</h2>
+        <p>以国产影视的类型差异为线索，整理剧情、悬疑、现实题材与青春成长等方向的作品。每张卡片都带有内容要点与适合的观看场景，可按标签筛选，也可使用搜索框快速定位。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单标签筛选">
+        <span>标签筛选：</span>
+        <button class="filter-btn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="filter-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="filter-btn" data-tag="现实" aria-pressed="false">现实</button>
+        <button class="filter-btn" data-tag="青春" aria-pressed="false">青春</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="剧情" data-search="国产剧情长片 家庭叙事">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="国产剧情片观影场景，影院座椅与银幕光影" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">剧情</span>
+            <h3>家庭叙事里的国产剧情长片</h3>
+            <p>聚焦三代人关系变化，用生活化对白推进情绪，适合在安静的周末完整观看，结束后更容易留下回想空间。</p>
+            <div class="card-meta">
+              <span>片单编号 01</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="86">♥ 86</button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-search="国产悬疑 结构叙事 反转">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="国产悬疑影视内容，夜色城市与灯光氛围" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">悬疑</span>
+            <h3>结构叙事先行的国产悬疑作品</h3>
+            <p>以多线并行和时间错位推进，信息点在细节中埋设，二刷时能发现许多第一次忽略的伏笔。</p>
+            <div class="card-meta">
+              <span>片单编号 02</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="124">♥ 124</button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现实" data-search="国产现实题材 城市生活 职业">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="现实题材国产影视内容，城市街景与日常人物" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">现实</span>
+            <h3>现实题材中的城市与职业群像</h3>
+            <p>从普通职业切入，用克制镜头记录日常压力与选择，节奏不快，但对生活细节的观察相当扎实。</p>
+            <div class="card-meta">
+              <span>片单编号 03</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="73">♥ 73</button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="青春" data-search="国产青春 校园 成长">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="青春成长题材国产影视，校园与光线氛围" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">青春</span>
+            <h3>青春成长题材的情绪表达</h3>
+            <p>把成长中的犹豫与和解放在轻量叙事里，画面明亮，适合与朋友一起讨论角色选择的合理性。</p>
+            <div class="card-meta">
+              <span>片单编号 04</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="58">♥ 58</button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-search="国产年代剧 时代变化 群像">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=700&q=70" alt="年代感国产影视内容，老式建筑与街道" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">剧情</span>
+            <h3>年代背景下的国产群像叙事</h3>
+            <p>以时间跨度呈现人物命运变化，服化道与生活细节考究，适合喜欢慢节奏叙事的观众。</p>
+            <div class="card-meta">
+              <span>片单编号 05</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="91">♥ 91</button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-search="国产犯罪 调查 心理">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="悬疑犯罪国产影视内容，影院与暗色光影" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">悬疑</span>
+            <h3>心理线索与调查推进的国产作品</h3>
+            <p>以人物心理变化作为推进动力，案件只是外壳，真正值得讨论的是角色在压力下的选择逻辑。</p>
+            <div class="card-meta">
+              <span>片单编号 06</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="143">♥ 143</button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的片单，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=900&q=70" alt="居家观影环境，屏幕、耳机与舒适座位，对应国产影视观影指南" width="900" height="640" loading="lazy">
+      </figure>
+      <div>
+        <h2>刺激一区xx国产观影指南：从选择到理解</h2>
+        <p>面对数量庞大的国产影视内容，真正花时间的往往不是观看本身，而是筛选。这里把筛选与理解拆成几个可操作的步骤，让每一次打开播放设备都更有目标感。</p>
+        <ul>
+          <li><span class="dot"></span><span><b>先定情绪：</b>想看放松、紧张还是需要慢慢消化，情绪目标是国产影视选择中最有效的一步。</span></li>
+          <li><span class="dot"></span><span><b>再看时长：</b>长片适合完整时段，单元剧和短剧更适合碎片时间，避免中途被打断影响体验。</span></li>
+          <li><span class="dot"></span><span><b>关注主创：</b>追踪导演与编剧的既往作品，比单看宣传语更能判断国产影视的表达倾向。</span></li>
+          <li><span class="dot"></span><span><b>记录感受：</b>看后写三行笔记，日后回看片单时更容易形成自己的审美判断。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">幕后资讯</div>
+        <h2>国产影视幕后与行业动态观察</h2>
+        <p>围绕制作流程、题材趋势与演员合作整理观察记录，帮助你从创作侧理解国产影视作品为何呈现出当前的样貌。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>国产影视题材结构趋于多元</h3>
+          <p>现实题材与悬疑类型的排播比例继续上升，短剧集形式被更多主创采用。观众对国产影视的耐心正在回流到剧本和人物塑造上，制作端也开始重视前期文本打磨。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <h3>幕后台词与声效流程优化</h3>
+          <p>部分国产影视项目在拍摄期同步完成收音方案设计，减少后期配音比例。演员的现场表演完整度提高，也让观众在观看国产影视时更容易投入情境。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-06">2026.10.06</time>
+          <h3>青年导演与国产影视新表达</h3>
+          <p>新一批创作者把镜头对准小镇、工厂与城市边缘，形成更生活化的国产影视质感。低成本作品依靠细节取胜，在影迷讨论中获得了持续关注。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-09-15">2026.09.15</time>
+          <h3>国产影视衍生讨论空间扩大</h3>
+          <p>围绕角色动机与镜头语言的长评逐渐增多，国产影视的讨论从剧情猜测转向创作方法。影迷社区的内容质量提升，也反过来影响了作品的口碑传播方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2>加入刺激一区xx国产影迷社区</h2>
+          <p>这里是国产影视爱好者的交流角落。可以提交片单建议、参与类型讨论、分享幕后观察，也可以通过投稿入口告诉我们你想看的国产影视方向。</p>
+          <div class="actions">
+            <button class="btn-primary" id="postBtn" type="button">投稿入口</button>
+            <button class="btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+          </div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="subEmail" class="skip">邮箱订阅</label>
+            <input id="subEmail" type="email" placeholder="留下邮箱，获取片单更新提示" required>
+            <button class="btn-primary" type="submit">订阅</button>
+          </form>
+        </div>
+        <ul>
+          <li>每周更新国产影视片单与标签结构</li>
+          <li>幕后资讯与主创信息集中整理</li>
+          <li>影迷评论与观影笔记相互补充</li>
+          <li>内容以国产影视选择与理解为核心</li>
+          <li>支持标签筛选与关键词搜索定位</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">常见问答</div>
+        <h2>关于刺激一区xx国产内容的问题</h2>
+        <p>整理影迷常提到的几个问题，帮助更快了解本站国产影视内容的组织方式与使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">刺激一区xx国产内容主要整理哪些方向？<span class="plus">+</span></button>
+          <div class="faq-a"><p>以国产影视作品为核心，覆盖剧情、悬疑、现实题材与青春成长等常见类型，同时补充主创信息、幕后观察与观影方法，方便影迷按自己的兴趣组合浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单筛选和搜索是如何工作的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>标签筛选与搜索框都在前端完成匹配，不会跳转页面。选择标签会过滤卡片，输入关键词会按标题与描述进行匹配，两者可以配合使用，无结果时会显示提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一部国产影视是否适合自己？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议先明确观看时的情绪需求与可用时长，再关注导演、编剧与演员的既往作品。本站的观影指南列出了筛选步骤，可以作为参考起点，最终仍以个人感受为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以提交想看的国产影视方向吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。通过页面中的投稿入口提交片单建议或题材方向，内容整理时会参考这些反馈，后续更新也会优先覆盖讨论较集中的国产影视类型。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>刺激一区xx</h3>
+        <p>国产影视内容精选站点，围绕类型片单、观影指南与幕后资讯进行整理，为影迷提供清晰、可检索的国产影视浏览体验。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#pick">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">幕后资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区互动</h3>
+        <ul>
+          <li><a href="#community">影迷社区</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><button class="icon-btn" id="reportBtn" type="button">反馈问题</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>刺激一区xx</li>
+          <li>国产影视</li>
+          <li>国产片单</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 刺激一区xx · 国产影视内容整理</span>
+      <span>页面内容以国产影视选择与理解为主题</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请写下你希望看到的国产影视题材或片单方向，我们会整理进后续更新。也可在影迷社区继续讨论。</p>
+    <div class="close-row">
+      <button class="btn-ghost" id="modalCancel" type="button">关闭</button>
+      <button class="btn-primary" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "刺激一区xx",
+  "alternateName": "刺激一区xx国产影视精选",
+  "url": "https://example.com/",
+  "description": "刺激一区xx国产频道聚焦国产影视内容精选，提供片单推荐、观影指南与幕后资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainnav = document.getElementById('mainnav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '刺激一区xx国产影视内容精选', url: location.href };
+    if (navigator.share) {
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('已生成分享提示，欢迎把本站推荐给影迷朋友');
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = link; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* fav toggle */
+  var favToggle = document.getElementById('favToggle');
+  favToggle.addEventListener('click', function(){
+    var on = favToggle.getAttribute('aria-pressed') === 'true';
+    favToggle.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favToggle.textContent = on ? '收藏本站' : '已收藏';
+    showToast(on ? '已取消收藏本站' : '已收藏本站');
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('active');
+      btn.textContent = '♥ ' + (base + (liked ? 1 : 0));
+      if (liked) showToast('已点赞这部国产片单');
+    });
+  });
+
+  /* save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('active');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏片单' : '已从收藏片单移除');
+    });
+  });
+
+  /* filter + search */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = ((card.getAttribute('data-search')||'') + ' ' + card.textContent).toLowerCase();
+      var okTag = currentTag === '全部' || tag === currentTag;
+      var okSearch = !q || text.indexOf(q) !== -1;
+      var show = okTag && okSearch;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    return visible;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      filterBtns.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    var n = applyFilter();
+    if (searchInput.value.trim()) {
+      showToast(n > 0 ? '找到 ' + n + ' 条相关国产片单' : '没有找到匹配的片单');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+  });
+
+  /* faq */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('postBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请写下你希望看到的国产影视题材或片单方向，我们会整理进后续更新。也可在影迷社区继续讨论。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈问题', '感谢反馈。请描述你遇到的页面或内容问题，我们会核对国产影视片单信息并尽快调整。');
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录你的反馈，感谢支持');
+  });
+  modalMask.addEventListener('click', function(e){
+    if (e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* subscribe */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var val = (email.value || '').trim();
+    if (!val || val.indexOf('@') === -1) {
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，后续片单更新会提醒你');
+    email.value = '';
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, { passive: true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
